@@ -1,0 +1,5 @@
+# openvino-genai
+mcp
+# transformers
+flask
+flask-cors
